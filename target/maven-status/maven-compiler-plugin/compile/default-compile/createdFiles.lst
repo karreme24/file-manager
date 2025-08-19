@@ -1,0 +1,11 @@
+com\karreme\Response\ResponseMessage.class
+com\karreme\Entity\FileEntity$FileEntityBuilder.class
+com\karreme\Repository\FileRepository.class
+com\karreme\Controller\FileController.class
+com\karreme\FilManagerApplication.class
+com\karreme\Service\FileService.class
+com\karreme\Entity\FileEntity.class
+com\karreme\Response\ResponseFile.class
+com\karreme\Exception\FileManagerExceptionHandler.class
+com\karreme\Response\ResponseFile$ResponseFileBuilder.class
+com\karreme\Service\FileServiceImpl.class
